@@ -70,7 +70,7 @@ claude plugin test .
 
 Try it in a session with `claude --plugin-dir .`.
 
-Issues and pull requests are welcome. Bump `version` in `.claude-plugin/plugin.json` when a change should reach people who already installed the mod.
+Issues and pull requests are welcome. See the [contributing guide](CONTRIBUTING.md).
 
 ## License
 
