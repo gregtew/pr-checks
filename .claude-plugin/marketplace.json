@@ -1,0 +1,14 @@
+{
+  "name": "pr-checks-mod",
+  "description": "The PR checks mod for Claude Code.",
+  "owner": {
+    "name": "gregtew"
+  },
+  "plugins": [
+    {
+      "name": "pr-checks",
+      "source": "./",
+      "description": "Shows whether the current branch's PR checks are running, failed or passed, on a PR icon above the prompt."
+    }
+  ]
+}

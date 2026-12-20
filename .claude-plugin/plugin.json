@@ -1,0 +1,20 @@
+{
+  "name": "pr-checks",
+  "version": "0.1.0",
+  "description": "Shows whether the current branch's PR checks are running, failed or passed, on a PR icon above the prompt.",
+  "author": {
+    "name": "gregtew",
+    "url": "https://github.com/gregtew"
+  },
+  "homepage": "https://github.com/gregtew/pr-checks",
+  "repository": "https://github.com/gregtew/pr-checks",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "pull-request",
+    "ci",
+    "checks",
+    "status"
+  ],
+  "types": "./types/index.d.ts"
+}
